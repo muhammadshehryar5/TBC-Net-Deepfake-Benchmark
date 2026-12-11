@@ -1,0 +1,16 @@
+{
+  "paper_id": 147,
+  "venue": "ICECT 2027",
+  "threshold": 0.5,
+  "seeds": [
+    42,
+    77,
+    123,
+    999,
+    2026
+  ],
+  "n_clips": 3890,
+  "n_groups": 293,
+  "protocol_b_uses_sbi": false,
+  "protocol_b_n_orth": 40
+}
